@@ -1,9 +1,9 @@
 # Junior DevOps Engineer – Home Task (webz.io)
 
-[![CI](https://github.com/maxyana84-lab/webz-devops-task/actions/workflows/ci.yml/badge.svg)](https://github.com/maxyana84-lab/webz-devops-task/actions/workflows/ci.yml)
+[![CI](https://github.com/Maxim-Shefter/webz-devops-task/actions/workflows/ci.yml/badge.svg)](https://github.com/Maxim-Shefter/webz-devops-task/actions/workflows/ci.yml)
 
 Every push runs all task tests on GitHub Actions
-([Actions tab](https://github.com/maxyana84-lab/webz-devops-task/actions)):
+([Actions tab](https://github.com/Maxim-Shefter/webz-devops-task/actions)):
 
 | Job | What it proves |
 |---|---|
